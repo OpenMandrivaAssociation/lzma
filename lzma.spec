@@ -29,6 +29,11 @@ Patch12:	lzma-4.32.2-sdk-changes.patch
 Patch16:	lzma-4.32.7-format_not_a_string_literal_and_no_format_arguments.diff
 # for squashfs-lzma library
 Patch17:	lzma-aarch64.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	diffutils
 BuildRequires:	dos2unix
 BuildRequires:	pkgconfig(zlib)
