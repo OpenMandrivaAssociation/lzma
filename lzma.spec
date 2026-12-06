@@ -90,7 +90,7 @@ Kernel modules for decoding LZMA compression.
 
 %prep
 %setup -qn %{name}-%{oldlzmaver} -a1
-%patch3 -p1 -b .sqlzma
+%patch 3 -p1 -b .sqlzma
 cp %{SOURCE3} .
 dos2unix *.txt
 
@@ -103,15 +103,15 @@ done
 
 find src/sdk -name makefile|xargs rm -f
 
-%patch4 -p1 -b .config_h
-%patch5 -p1 -b .quiet
-%patch6 -p0 -b .version
-%patch7 -p0 -b .fast
-%patch8 -p0 -b .gethandle
-%patch9 -p1 -b .text
-%patch12 -p1 -b .4.32.2
-%patch16 -p1 -b .format_not_a_string_literal_and_no_format_arguments
-%patch17 -p1 -b .aarch64
+%patch 4 -p1 -b .config_h
+%patch 5 -p1 -b .quiet
+%patch 6 -p0 -b .version
+%patch 7 -p0 -b .fast
+%patch 8 -p0 -b .gethandle
+%patch 9 -p1 -b .text
+%patch 12 -p1 -b .4.32.2
+%patch 16 -p1 -b .format_not_a_string_literal_and_no_format_arguments
+%patch 17 -p1 -b .aarch64
 
 pushd C/7zip/Compress/LZMA_C
 cp %{SOURCE3} kmod/
